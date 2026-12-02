@@ -51,6 +51,16 @@ Desarrollador Full Stack con más de 6 años de experiencia especializado en:
 
 ---
 
+## ☕ Apoyar mis proyectos
+Si algo de lo que hago te sirve (como [Iron Fit](https://github.com/lemuayala/iron-fit-releases)), podés darme una mano:
+
+[![Mercado Pago](https://img.shields.io/badge/Mercado%20Pago-Argentina-00B1EA?style=flat&logo=mercadopago&logoColor=white)](https://link.mercadopago.com.ar/lemuelayala)
+[![PayPal](https://img.shields.io/badge/PayPal-Resto%20del%20mundo-003087?style=flat&logo=paypal&logoColor=white)](https://paypal.me/lemuayala)
+
+Desde Argentina también por transferencia al alias **`lemuayalamp`** (sin comisión).
+
+---
+
 ## 📫 Contáctame
 ¿Interesado en colaborar o tienes un proyecto interesante?  
 ¡No dudes en contactarme!
